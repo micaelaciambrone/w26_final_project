@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NourishMe Meal Ideas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="skip"><a href="#main">Skip to Main Content</a></div>
+
+  <header>
+    <div class="header-inner">
+      <h1>NourishMe</h1>
+      <p class="site-tagline">Meal ideas based on what is already in your kitchen.</p>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="meals.html">Meal Ideas</a></li>
+          <li><a href="planner.html">Planner</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-intro">
+      <p class="section-label">Meal Discovery</p>
+      <h2>Add ingredients and see what you can make</h2>
+      <p>
+        Start with what you already have. Add ingredients one by one, then explore meal
+        suggestions and click a meal to view the full recipe.
+      </p>
+    </section>
+
+    <section class="form-card">
+      <form id="ingredient-form">
+        <label for="ingredient-input">Ingredient</label>
+        <input type="text" id="ingredient-input">
+        <button type="submit">Add Ingredient</button>
+      </form>
+
+      <p id="message"></p>
+
+      <ul id="ingredient-list"></ul>
+
+      <button id="show-meals" type="button">Show Meal Suggestions</button>
+    </section>
+
+    <section class="results-card">
+      <p class="section-label">Suggestions</p>
+      <h2>Matching meals</h2>
+      <div id="results"></div>
+      <div id="recipe-box"></div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+  <footer>
+  <div class="footer-content">
+
+    <div class="footer-brand">
+      <h3>NourishMe</h3>
+      <p>Simple meal planning with ingredients you already have.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="meals.html">Meal Ideas</a></li>
+        <li><a href="planner.html">Planner</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-extra">
+      <h4>About</h4>
+      <p>Designed for students looking to cook smarter, save money, and reduce food waste.</p>
+    </div>
+
+  </div>
+
+  <p class="footer-bottom">© 2026 NourishMe • Built for SI 539</p>
+</footer>
+</body>
+</html>
